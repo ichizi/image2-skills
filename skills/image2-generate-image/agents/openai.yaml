@@ -1,0 +1,4 @@
+interface:
+  display_name: "image2 Image Generation"
+  short_description: "Generate images through the image2 API"
+  default_prompt: "Use $image2-generate-image to generate an image with image2."
